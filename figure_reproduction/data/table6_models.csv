@@ -1,0 +1,8 @@
+Model,Features,AUC,Δ vs M2,95% CI
+M0,Mean connectivity,0.68,—,—
+M1,HCS + entropy,0.72,—,—
+M2,M1 + mean connectivity,0.76,—,—
+M3,Four edge centralities,0.74,—,—
+M4,M2 + NN + EV,0.78,0.02,"[-0.01, 0.05]"
+M5,M2 + CL + BT,0.81,0.05,"[0.01, 0.09]"
+M6,M2 + all edges,0.82,0.06,"[0.02, 0.10]"

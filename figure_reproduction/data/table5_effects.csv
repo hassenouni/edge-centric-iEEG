@@ -1,0 +1,5 @@
+Metric,Original d_z,Residual d_z,95% CI,Raw p,Holm p
+Nearest-neighbor,0.94,0.42,"[-0.116, 0.942]",0.1261,0.1261
+Edge eigenvector,1.44,0.85,"[0.245, 1.434]",0.005346,0.01069
+Edge closeness,2.04,1.25,"[0.555, 1.921]",0.0002615,0.001046
+Edge betweenness,1.9,1.1,"[0.441, 1.735]",0.0007922,0.002377
