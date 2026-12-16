@@ -60,13 +60,3 @@ The reference workflow covers preprocessing, functional network reconstruction, 
 The repository currently places the Python modules at its root, but `run_pipeline.py` and `tests/test_modules.py` import them from a `src` package that is not present. The runner also references configuration and documentation files that are absent from this checkout. The full pipeline and its numerical tests therefore require the missing package layout, configuration and inputs before they can run. The GitHub Actions workflow likewise references a figure script named `reproduce.py` that is not present.
 
 The figures are based on supplied derived data and reported summaries. They are not independent verification of the complete experiment. Consult the figure README for discrepancies and author checks before interpreting or reusing the outputs.
-
-## Citation
-
-If you use this repository, please cite the accompanying manuscript:
-
-Ouni, H., & Saidi, L. *Edge-centric organization of functional brain networks in preictal high-connectivity states.*
-
-## Keywords
-
-Intracranial EEG ? Epilepsy ? Functional connectivity ? Edge centrality ? High-connectivity states ? Network neuroscience
