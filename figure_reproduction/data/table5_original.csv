@@ -1,5 +1,0 @@
-Edge metric,Paired Cohen's,95% CI,Holm-adjusted p
-Nearest-neighbor,0.94,"[0.32, 1.54]",0.003
-Eigenvector,1.44,"[0.70, 2.16]",<0.001
-Closeness,2.04,"[1.13, 2.93]",<0.001
-Betweenness,1.90,"[1.03, 2.75]",<0.001

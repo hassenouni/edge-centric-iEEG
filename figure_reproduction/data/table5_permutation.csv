@@ -1,5 +1,0 @@
-Metric,Observed HCS,Null expected,Ratio,Permutation p
-Nearest-neighbor,40.1%,35.2%,1.14,0.018
-Edge eigenvector,45.1%,33.8%,1.33,0.002
-Edge closeness,57.1%,36.0%,1.59,<0.001
-Edge betweenness,52.4%,35.5%,1.48,<0.001
